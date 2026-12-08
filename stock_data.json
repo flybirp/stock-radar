@@ -1,18 +1,24 @@
 {
-  "generated_at": "2026-12-07 23:25:05",
+  "generated_at": "2026-12-08 21:36:33",
   "csv_source": "20260119-ret.csv",
   "total_stocks": 30,
   "stocks": [
     {
       "code": "301209",
       "name": "联合化学",
-      "price": "48.59",
-      "change_pct": "-19.3%",
+      "price": "51.28",
+      "change_pct": "5.54%",
       "target_date": "20260119",
       "min_distance": 64.3126,
       "min_distance_name": "瑞达期货-20251020-20251107",
       "matching_period": "['20251226']-['20260119']",
       "news": [
+        {
+          "title": "联合化学：投资参股公司米莱芯程业务正在稳步进行",
+          "date": "12-08 12:09",
+          "source": "联合化学资讯",
+          "url": "https://guba.eastmoney.com/news,301209,1807068337.html"
+        },
         {
           "title": "深股通现身21只个股龙虎榜",
           "date": "12-07 09:07",
@@ -54,20 +60,14 @@
           "date": "12-07 04:26",
           "source": "联合化学资讯",
           "url": "https://guba.eastmoney.com/news,301209,1806702492.html"
-        },
-        {
-          "title": "A股收评：创业板指跌超2%！硬科技全线回调，大消费、黄金股走强",
-          "date": "12-07 04:10",
-          "source": "联合化学资讯",
-          "url": "https://guba.eastmoney.com/news,301209,1806701918.html"
         }
       ]
     },
     {
       "code": "688081",
       "name": "兴图新科",
-      "price": "28.52",
-      "change_pct": "13.08%",
+      "price": "26.95",
+      "change_pct": "-5.5%",
       "target_date": "20260119",
       "min_distance": 64.9895,
       "min_distance_name": "瑞达期货-20251020-20251107",
@@ -126,13 +126,19 @@
     {
       "code": "600895",
       "name": "张江高科",
-      "price": "28.28",
-      "change_pct": "-9.99%",
+      "price": "28.0",
+      "change_pct": "-0.99%",
       "target_date": "20260119",
       "min_distance": 65.8379,
       "min_distance_name": "瑞达期货-20251020-20251107",
       "matching_period": "['20251226']-['20260119']",
       "news": [
+        {
+          "title": "年发射1万次！海外监管与资本双催化 商业航天产业加速元年将至(附股)",
+          "date": "12-08 08:25",
+          "source": "张江高科资讯",
+          "url": "https://guba.eastmoney.com/news,600895,1806818437.html"
+        },
         {
           "title": "光刻机概念下跌6.76%，主力资金净流出44股",
           "date": "12-07 05:35",
@@ -174,25 +180,25 @@
           "date": "12-04 09:19",
           "source": "张江高科资讯",
           "url": "https://guba.eastmoney.com/news,600895,1806053271.html"
-        },
-        {
-          "title": "张江高科：股票交易异常波动公告",
-          "date": "12-04 08:05",
-          "source": "张江高科资讯",
-          "url": "https://guba.eastmoney.com/news,600895,1806048012.html"
         }
       ]
     },
     {
       "code": "300572",
       "name": "安车检测",
-      "price": "22.02",
-      "change_pct": "-3.84%",
+      "price": "20.16",
+      "change_pct": "-8.45%",
       "target_date": "20260119",
       "min_distance": 66.287,
       "min_distance_name": "瑞达期货-20251020-20251107",
       "matching_period": "['20251226']-['20260119']",
       "news": [
+        {
+          "title": "牧原股份：11月商品猪销售收入68.87亿元，同比下降26.65%丨A股公告避雷针",
+          "date": "12-08 08:27",
+          "source": "安车检测资讯",
+          "url": "https://guba.eastmoney.com/news,300572,1806819218.html"
+        },
         {
           "title": "安车检测：关于大股东拟协议转让第二期股份暨权益变动的提示性公告",
           "date": "12-07 09:35",
@@ -234,25 +240,31 @@
           "date": "12-03 02:29",
           "source": "安车检测资讯",
           "url": "https://guba.eastmoney.com/news,300572,1805309409.html"
-        },
-        {
-          "title": "今日盘中突破半年线个股",
-          "date": "12-03 11:04",
-          "source": "安车检测资讯",
-          "url": "https://guba.eastmoney.com/news,300572,1805086969.html"
         }
       ]
     },
     {
       "code": "000948",
       "name": "南天信息",
-      "price": "13.71",
-      "change_pct": "-2.21%",
+      "price": "13.58",
+      "change_pct": "-0.95%",
       "target_date": "20260119",
       "min_distance": 66.409,
       "min_distance_name": "瑞达期货-20251020-20251107",
       "matching_period": "['20251226']-['20260119']",
       "news": [
+        {
+          "title": "南天信息（000948）：中标昆明市儿童医院采购项目，中标金额为198.00万元",
+          "date": "12-08 05:34",
+          "source": "南天信息资讯",
+          "url": "https://guba.eastmoney.com/news,000948,1807264478.html"
+        },
+        {
+          "title": "南天信息信创及AI业务取得新进展",
+          "date": "12-08 01:02",
+          "source": "南天信息资讯",
+          "url": "https://guba.eastmoney.com/news,000948,1807157965.html"
+        },
         {
           "title": "南天信息因会计核算等问题被责令改正并出具警示函",
           "date": "12-07 07:11",
@@ -288,18 +300,6 @@
           "date": "12-04 06:56",
           "source": "南天信息资讯",
           "url": "https://guba.eastmoney.com/news,000948,1806037145.html"
-        },
-        {
-          "title": "南天信息：公司及相关责任人收到行政监管措施决定书",
-          "date": "12-04 06:06",
-          "source": "南天信息资讯",
-          "url": "https://guba.eastmoney.com/news,000948,1806020746.html"
-        },
-        {
-          "title": "南天信息（000948）：中标广州水投城市服务有限公司采购项目，中标金额为182.08万元",
-          "date": "12-04 05:44",
-          "source": "南天信息资讯",
-          "url": "https://guba.eastmoney.com/news,000948,1806013990.html"
         }
       ]
     },
@@ -307,67 +307,67 @@
       "code": "600028",
       "name": "中国石化",
       "price": "5.86",
-      "change_pct": "2.27%",
+      "change_pct": "0%",
       "target_date": "20260119",
       "min_distance": 66.4614,
       "min_distance_name": "瑞达期货-20251020-20251107",
       "matching_period": "['20251226']-['20260119']",
       "news": [
         {
-          "title": "中国石油化工股份(00386.HK)连续8日回购，累计回购4263.60万股",
-          "date": "12-07 09:07",
+          "title": "中国石油化工股份(00386.HK)12月8日回购537.60万股，耗资2411.24万港元",
+          "date": "12-08 10:09",
           "source": "中国石化资讯",
-          "url": "https://guba.eastmoney.com/news,600028,1806759797.html"
+          "url": "https://guba.eastmoney.com/news,600028,1807313319.html"
         },
         {
-          "title": "原党委副书记、厂长王洪宝，涉嫌严重违纪违法",
-          "date": "12-07 08:15",
+          "title": "碧桂园服务斥资83.59万港元回购17.4万股丨港股公告精选",
+          "date": "12-08 09:06",
           "source": "中国石化资讯",
-          "url": "https://guba.eastmoney.com/news,600028,1806752445.html"
+          "url": "https://guba.eastmoney.com/news,600028,1807301322.html"
         },
         {
-          "title": "中国石化每日向北方6省市增供天然气约1500万立方米",
-          "date": "12-07 06:49",
+          "title": "中国石化：12月8日回购537.6万股H股 拟用于注销",
+          "date": "12-08 06:14",
           "source": "中国石化资讯",
-          "url": "https://guba.eastmoney.com/news,600028,1806734538.html"
+          "url": "https://guba.eastmoney.com/news,600028,1807271626.html"
         },
         {
-          "title": "中国石油化工股份(00386)12月7日斥资约2398.33万港元回购538.6万股",
-          "date": "12-07 05:59",
+          "title": "青海省成品油市场智慧监管平台全面建成投运",
+          "date": "12-08 06:10",
           "source": "中国石化资讯",
-          "url": "https://guba.eastmoney.com/news,600028,1806724020.html"
+          "url": "https://guba.eastmoney.com/news,600028,1807308510.html"
         },
         {
-          "title": "中国石油化工股份(00386.HK)12月7日耗资2398.3万港元回购538.6万股",
-          "date": "12-07 05:52",
+          "title": "中国石油化工股份(00386)12月8日耗资约2411.24万港元回购537.6万股",
+          "date": "12-08 05:50",
           "source": "中国石化资讯",
-          "url": "https://guba.eastmoney.com/news,600028,1806722767.html"
+          "url": "https://guba.eastmoney.com/news,600028,1807267589.html"
         },
         {
-          "title": "中国石油化工股份：12月7日斥资2398.33万港元回购538.6万股",
-          "date": "12-07 05:50",
+          "title": "中国石油化工股份(00386.HK)12月8日耗资2411.24万港元回购537.6万股",
+          "date": "12-08 05:46",
           "source": "中国石化资讯",
-          "url": "https://guba.eastmoney.com/news,600028,1806725247.html"
+          "url": "https://guba.eastmoney.com/news,600028,1807266701.html"
         },
         {
-          "title": "中国石化全力做好供暖季保供工作 每日向北方6省市增供天然气约1500万立方米",
-          "date": "12-07 05:42",
+          "title": "中国石油化工股份：12月8日斥资2411.24万港元回购537.60万股",
+          "date": "12-08 05:41",
           "source": "中国石化资讯",
-          "url": "https://guba.eastmoney.com/news,600028,1806730760.html"
+          "url": "https://guba.eastmoney.com/news,600028,1807267540.html"
         },
         {
-          "title": "贝莱德在中国石油化工股份的H股好仓比例下降0.65%至7.43%",
-          "date": "12-07 05:20",
+          "title": "《中国企业碳中和贡献力（CCC）研究报告（2026）》发布",
+          "date": "12-08 12:19",
           "source": "中国石化资讯",
-          "url": "https://guba.eastmoney.com/news,600028,1806719868.html"
+          "url": "https://guba.eastmoney.com/news,600028,1807073844.html"
         }
       ]
     },
     {
       "code": "002072",
       "name": "凯瑞德",
-      "price": "4.96",
-      "change_pct": "-4.06%",
+      "price": "5.19",
+      "change_pct": "4.64%",
       "target_date": "20260119",
       "min_distance": 67.9029,
       "min_distance_name": "瑞达期货-20251020-20251107",
@@ -426,8 +426,8 @@
     {
       "code": "601519",
       "name": "大智慧",
-      "price": "7.02",
-      "change_pct": "-1.4%",
+      "price": "7.18",
+      "change_pct": "2.28%",
       "target_date": "20260119",
       "min_distance": 69.582,
       "min_distance_name": "航天发展-20251017-20251112",
@@ -486,13 +486,25 @@
     {
       "code": "603236",
       "name": "移远通信",
-      "price": "84.59",
-      "change_pct": "-0.62%",
+      "price": "87.37",
+      "change_pct": "3.29%",
       "target_date": "20260119",
       "min_distance": 70.6473,
       "min_distance_name": "瑞达期货-20251020-20251107",
       "matching_period": "['20251226']-['20260119']",
       "news": [
+        {
+          "title": "移远通信脱水研报：车载与智能方案占比近50%撑起第二曲线，端侧AI放量仍看订单转化",
+          "date": "12-08 07:50",
+          "source": "移远通信资讯",
+          "url": "https://guba.eastmoney.com/news,603236,1807289267.html"
+        },
+        {
+          "title": "年发射1万次！海外监管与资本双催化 商业航天产业加速元年将至(附股)",
+          "date": "12-08 08:25",
+          "source": "移远通信资讯",
+          "url": "https://guba.eastmoney.com/news,603236,1806818437.html"
+        },
         {
           "title": "资金风向标 | 12月4日两融余额减少150.72亿元 常山北明获融资净买入3.06亿元",
           "date": "12-07 10:07",
@@ -528,31 +540,37 @@
           "date": "12-03 09:51",
           "source": "移远通信资讯",
           "url": "https://guba.eastmoney.com/news,603236,1804971910.html"
-        },
-        {
-          "title": "开源鸿蒙跑出加速度 自主可控数字底座露锋芒",
-          "date": "12-03 02:11",
-          "source": "移远通信资讯",
-          "url": "https://guba.eastmoney.com/news,603236,1804833136.html"
-        },
-        {
-          "title": "中国财富ESG：通信设备行业可持续发展格局加速分化",
-          "date": "12-02 06:20",
-          "source": "移远通信资讯",
-          "url": "https://guba.eastmoney.com/news,603236,1804769135.html"
         }
       ]
     },
     {
       "code": "603843",
       "name": "*ST正平",
-      "price": "4.0",
-      "change_pct": "25%",
+      "price": "4.03",
+      "change_pct": "0.75%",
       "target_date": "20260119",
       "min_distance": 70.8896,
       "min_distance_name": "中信证券-20240708-20240730",
       "matching_period": "['20251224']-['20260119']",
       "news": [
+        {
+          "title": "603843，突发！实控人之一金生光被留置，去年两个多月曾收获26个涨停",
+          "date": "12-08 08:27",
+          "source": "*ST正平资讯",
+          "url": "https://guba.eastmoney.com/news,603843,1807262382.html"
+        },
+        {
+          "title": "立方风控鸟·早报（12月8日）",
+          "date": "12-08 08:05",
+          "source": "*ST正平资讯",
+          "url": "https://guba.eastmoney.com/news,603843,1806816580.html"
+        },
+        {
+          "title": "12月8日投资避雷针：国晟科技光伏板块主要子公司未复产 明日起将被实施ST",
+          "date": "12-08 08:04",
+          "source": "*ST正平资讯",
+          "url": "https://guba.eastmoney.com/news,603843,1806816114.html"
+        },
         {
           "title": "12月7日晚间重要公告 | 603843 实控人之一被留置",
           "date": "12-07 11:43",
@@ -582,32 +600,14 @@
           "date": "12-07 08:20",
           "source": "*ST正平资讯",
           "url": "https://guba.eastmoney.com/news,603843,1806751394.html"
-        },
-        {
-          "title": "*ST正平(603843.SH)：实际控制人之一金生光被留置",
-          "date": "12-07 08:07",
-          "source": "*ST正平资讯",
-          "url": "https://guba.eastmoney.com/news,603843,1806746687.html"
-        },
-        {
-          "title": "昔日“妖股”*ST正平，实控人之一金生光被留置，去年两个多月曾收获26个涨停",
-          "date": "12-07 07:52",
-          "source": "*ST正平资讯",
-          "url": "https://guba.eastmoney.com/news,603843,1806744613.html"
-        },
-        {
-          "title": "又有A股实控人，被留置！",
-          "date": "12-07 07:42",
-          "source": "*ST正平资讯",
-          "url": "https://guba.eastmoney.com/news,603843,1806749394.html"
         }
       ]
     },
     {
       "code": "300652",
       "name": "雷迪克",
-      "price": "33.42",
-      "change_pct": "1.83%",
+      "price": "34.65",
+      "change_pct": "3.68%",
       "target_date": "20260119",
       "min_distance": 70.9504,
       "min_distance_name": "华纳药厂-20250409-20250512",
@@ -666,68 +666,68 @@
     {
       "code": "002600",
       "name": "领益智造",
-      "price": "10.27",
-      "change_pct": "-2.75%",
+      "price": "10.74",
+      "change_pct": "4.58%",
       "target_date": "20260119",
       "min_distance": 71.2806,
       "min_distance_name": "瑞达期货-20251020-20251107",
       "matching_period": "['20251226']-['20260119']",
       "news": [
         {
+          "title": "以技术创新为引擎 推动消费扩容提质",
+          "date": "12-09 01:52",
+          "source": "领益智造资讯",
+          "url": "https://guba.eastmoney.com/news,002600,1807330166.html"
+        },
+        {
+          "title": "领益智造(01688.HK)12月8日回购2244.52万港元，已连续12日回购",
+          "date": "12-08 10:09",
+          "source": "领益智造资讯",
+          "url": "https://guba.eastmoney.com/news,002600,1807313049.html"
+        },
+        {
+          "title": "高盛：中国智能手机10月出货环比增41%至2800万部，前10个月同比降13%，高昂存储成本压制需求",
+          "date": "12-08 08:20",
+          "source": "领益智造资讯",
+          "url": "https://guba.eastmoney.com/news,002600,1807292548.html"
+        },
+        {
+          "title": "领益智造(01688)12月8日斥资2244.52万港元回购475.73万股",
+          "date": "12-08 06:48",
+          "source": "领益智造资讯",
+          "url": "https://guba.eastmoney.com/news,002600,1807277450.html"
+        },
+        {
+          "title": "领益智造(01688.HK)12月8日耗资2244.5万港元回购475.7万股",
+          "date": "12-08 06:44",
+          "source": "领益智造资讯",
+          "url": "https://guba.eastmoney.com/news,002600,1807276960.html"
+        },
+        {
+          "title": "研报掘金丨东方证券：维持领益智造“买入”评级，目标价16.15元",
+          "date": "12-08 03:33",
+          "source": "领益智造资讯",
+          "url": "https://guba.eastmoney.com/news,002600,1807234853.html"
+        },
+        {
+          "title": "大模型公司集体下场！物理AI成必争之地 多股获机构扎堆调研(名单)",
+          "date": "12-08 12:17",
+          "source": "领益智造资讯",
+          "url": "https://guba.eastmoney.com/news,002600,1807069570.html"
+        },
+        {
           "title": "领益智造(01688.HK)12月7日回购200.11万股，耗资922.93万港元",
           "date": "12-07 09:04",
           "source": "领益智造资讯",
           "url": "https://guba.eastmoney.com/news,002600,1806759787.html"
-        },
-        {
-          "title": "广东领益智造股份有限公司增持领益智造(01688)约221.56万股 每股作价约4.69港元",
-          "date": "12-07 07:32",
-          "source": "领益智造资讯",
-          "url": "https://guba.eastmoney.com/news,002600,1806740635.html"
-        },
-        {
-          "title": "领益智造(01688)12月7日斥资约922.93万港元回购约200.11万股",
-          "date": "12-07 06:40",
-          "source": "领益智造资讯",
-          "url": "https://guba.eastmoney.com/news,002600,1806731682.html"
-        },
-        {
-          "title": "领益智造(01688.HK)12月7日耗资922.9万港元回购200.1万股",
-          "date": "12-07 06:31",
-          "source": "领益智造资讯",
-          "url": "https://guba.eastmoney.com/news,002600,1806729834.html"
-        },
-        {
-          "title": "115家港股公司回购 斥资5.88亿港元",
-          "date": "12-07 09:40",
-          "source": "领益智造资讯",
-          "url": "https://guba.eastmoney.com/news,002600,1806308981.html"
-        },
-        {
-          "title": "AI走入物理世界：国产算力、智能体与具身智能如何完成价值闭环",
-          "date": "12-06 08:31",
-          "source": "领益智造资讯",
-          "url": "https://guba.eastmoney.com/news,002600,1806203793.html"
-        },
-        {
-          "title": "领益智造CFO王涛：提前卡位，在不确定中找到自己的确定性",
-          "date": "12-06 07:55",
-          "source": "领益智造资讯",
-          "url": "https://guba.eastmoney.com/news,002600,1806221089.html"
-        },
-        {
-          "title": "领益智造参与设立长光创投基金 布局半导体材料、光通信、芯片制造等领域",
-          "date": "12-06 03:41",
-          "source": "领益智造资讯",
-          "url": "https://guba.eastmoney.com/news,002600,1806183868.html"
         }
       ]
     },
     {
       "code": "301383",
       "name": "天键股份",
-      "price": "20.88",
-      "change_pct": "-3.51%",
+      "price": "22.32",
+      "change_pct": "6.9%",
       "target_date": "20260119",
       "min_distance": 72.0195,
       "min_distance_name": "瑞达期货-20251020-20251107",
@@ -786,8 +786,8 @@
     {
       "code": "603507",
       "name": "振江股份",
-      "price": "17.39",
-      "change_pct": "-0.74%",
+      "price": "18.23",
+      "change_pct": "4.83%",
       "target_date": "20260119",
       "min_distance": 72.3949,
       "min_distance_name": "航天发展-20251017-20251112",
@@ -846,8 +846,8 @@
     {
       "code": "688010",
       "name": "福光股份",
-      "price": "22.85",
-      "change_pct": "-12.12%",
+      "price": "23.33",
+      "change_pct": "2.1%",
       "target_date": "20260119",
       "min_distance": 72.6728,
       "min_distance_name": "瑞达期货-20251020-20251107",
@@ -907,7 +907,7 @@
       "code": "600568",
       "name": "ST中珠",
       "price": "1.79",
-      "change_pct": "-0.56%",
+      "change_pct": "0%",
       "target_date": "20260119",
       "min_distance": 72.7113,
       "min_distance_name": "中信证券-20240708-20240730",
@@ -966,19 +966,13 @@
     {
       "code": "301070",
       "name": "开勒股份",
-      "price": "38.68",
-      "change_pct": "-5.43%",
+      "price": "39.95",
+      "change_pct": "3.28%",
       "target_date": "20260119",
       "min_distance": 72.7452,
       "min_distance_name": "瑞达期货-20251020-20251107",
       "matching_period": "['20251226']-['20260119']",
       "news": [
-        {
-          "title": "多地智驾新政密集落地 机构紧盯多只智能驾驶概念股(名单)",
-          "date": "12-08 06:59",
-          "source": "开勒股份资讯",
-          "url": "https://guba.eastmoney.com/news,301070,1806807704.html"
-        },
         {
           "title": "【概念速递】开勒股份新增“光通信模块”概念",
           "date": "12-03 04:26",
@@ -1020,14 +1014,20 @@
           "date": "11-30 09:19",
           "source": "开勒股份资讯",
           "url": "https://guba.eastmoney.com/news,301070,1803038231.html"
+        },
+        {
+          "title": "基金11月23日参与6家公司的调研活动",
+          "date": "11-24 10:05",
+          "source": "开勒股份资讯",
+          "url": "https://guba.eastmoney.com/news,301070,1800844125.html"
         }
       ]
     },
     {
       "code": "688297",
       "name": "中无人机",
-      "price": "31.7",
-      "change_pct": "-8.33%",
+      "price": "33.08",
+      "change_pct": "4.35%",
       "target_date": "20260119",
       "min_distance": 73.0139,
       "min_distance_name": "瑞达期货-20251020-20251107",
@@ -1086,68 +1086,68 @@
     {
       "code": "002501",
       "name": "*ST利源",
-      "price": "1.01",
-      "change_pct": "1.0%",
+      "price": "93",
+      "change_pct": "-7.92%",
       "target_date": "20260119",
       "min_distance": 73.2047,
       "min_distance_name": "瑞达期货-20251020-20251107",
       "matching_period": "['20251226']-['20260119']",
       "news": [
         {
-          "title": "*ST利源：截至11月30日最新股东户数7.83万户，较上期减少0.51%",
-          "date": "12-07 08:58",
+          "title": "12月8日晚间重要公告",
+          "date": "12-08 11:42",
           "source": "*ST利源资讯",
-          "url": "https://guba.eastmoney.com/news,002501,1806755681.html"
+          "url": "https://guba.eastmoney.com/news,002501,1807323466.html"
         },
         {
-          "title": "股价1元！002501，实控人计划增持",
-          "date": "12-07 09:22",
+          "title": "12月8日晚间重要公告集锦",
+          "date": "12-08 10:44",
           "source": "*ST利源资讯",
-          "url": "https://guba.eastmoney.com/news,002501,1806278730.html"
+          "url": "https://guba.eastmoney.com/news,002501,1807316877.html"
         },
         {
-          "title": "早新闻｜这些重要消息将影响股市",
-          "date": "12-07 07:49",
+          "title": "公告精选安通控股：拟使用不超50亿元投资建造9艘集装箱船舶；华立股份：不具备量子芯片、光量子整机或底层量子算法的设计及自主研发能力",
+          "date": "12-08 09:50",
           "source": "*ST利源资讯",
-          "url": "https://guba.eastmoney.com/news,002501,1806229004.html"
+          "url": "https://guba.eastmoney.com/news,002501,1807307775.html"
         },
         {
-          "title": "央广财经早报（12月7日）| 恒生科技指数大扩容；美股23小时交易启动；比特币大跌后反弹",
-          "date": "12-07 07:00",
+          "title": "股价跌破1元！002501 退市警报拉响！实控人已宣布增持",
+          "date": "12-08 09:39",
           "source": "*ST利源资讯",
-          "url": "https://guba.eastmoney.com/news,002501,1806223083.html"
+          "url": "https://guba.eastmoney.com/news,002501,1807307642.html"
         },
         {
-          "title": "【中证十点半】摩尔线程20000卡GPU交付；快意电梯拟4.68亿元取得江木智能60%股权",
-          "date": "12-06 10:30",
+          "title": "退市警报拉响！*ST利源跌破1元，此前重大资产重组终止",
+          "date": "12-08 09:06",
           "source": "*ST利源资讯",
-          "url": "https://guba.eastmoney.com/news,002501,1806214715.html"
+          "url": "https://guba.eastmoney.com/news,002501,1807301188.html"
         },
         {
-          "title": "多家A股公司，公告重要股东增持",
-          "date": "12-06 09:12",
+          "title": "*ST利源(002501.SZ)：股价存在可能因股价低于面值被终止上市的风险",
+          "date": "12-08 08:08",
           "source": "*ST利源资讯",
-          "url": "https://guba.eastmoney.com/news,002501,1806203406.html"
+          "url": "https://guba.eastmoney.com/news,002501,1807290493.html"
         },
         {
-          "title": "跌停后踩在1元面值线上，*ST利源实控人拟增持不低于5000万元护盘，退市风险未解",
-          "date": "12-06 07:52",
+          "title": "*ST利源：公司股票存在可能因股价低于面值被终止上市的风险",
+          "date": "12-08 07:43",
           "source": "*ST利源资讯",
-          "url": "https://guba.eastmoney.com/news,002501,1806198833.html"
+          "url": "https://guba.eastmoney.com/news,002501,1807287962.html"
         },
         {
-          "title": "12月6日晚间沪深上市公司重大事项公告最新快递",
-          "date": "12-06 07:32",
+          "title": "*ST利源：股票收盘价首次低于1元 存在可能因股价低于面值被终止上市的风险",
+          "date": "12-08 07:40",
           "source": "*ST利源资讯",
-          "url": "https://guba.eastmoney.com/news,002501,1806196414.html"
+          "url": "https://guba.eastmoney.com/news,002501,1807286560.html"
         }
       ]
     },
     {
       "code": "002678",
       "name": "珠江钢琴",
-      "price": "3.66",
-      "change_pct": "-0.54%",
+      "price": "3.77",
+      "change_pct": "3.01%",
       "target_date": "20260119",
       "min_distance": 73.303,
       "min_distance_name": "华纳药厂-20250409-20250512",
@@ -1206,8 +1206,8 @@
     {
       "code": "600184",
       "name": "光电股份",
-      "price": "12.71",
-      "change_pct": "-5.01%",
+      "price": "13.35",
+      "change_pct": "5.04%",
       "target_date": "20260119",
       "min_distance": 73.3047,
       "min_distance_name": "瑞达期货-20251020-20251107",
@@ -1266,13 +1266,19 @@
     {
       "code": "002389",
       "name": "航天彩虹",
-      "price": "15.15",
-      "change_pct": "-7.79%",
+      "price": "15.67",
+      "change_pct": "3.43%",
       "target_date": "20260119",
       "min_distance": 73.658,
       "min_distance_name": "瑞达期货-20251020-20251107",
       "matching_period": "['20251226']-['20260119']",
       "news": [
+        {
+          "title": "直击2026年珠海航展：各国代表在歼-35A“云龙”前轮流驻足观摩；一沙特代表：对中国的无人机及仿真模拟产品颇感兴趣，希望寻求合作",
+          "date": "12-08 01:01",
+          "source": "航天彩虹资讯",
+          "url": "https://guba.eastmoney.com/news,002389,1807093038.html"
+        },
         {
           "title": "超3000件防务装备、468项兵器重器“集结”！直击2026年珠海航展：大国重器硬核亮剑 “黑科技”折射中国实力",
           "date": "12-07 11:53",
@@ -1314,20 +1320,14 @@
           "date": "12-07 04:55",
           "source": "航天彩虹资讯",
           "url": "https://guba.eastmoney.com/news,002389,1806710211.html"
-        },
-        {
-          "title": "航天彩虹(002389.SZ)：截至2026年11月20日，公司股东数量是124001户",
-          "date": "12-04 03:34",
-          "source": "航天彩虹资讯",
-          "url": "https://guba.eastmoney.com/news,002389,1805977114.html"
         }
       ]
     },
     {
       "code": "002093",
       "name": "国脉科技",
-      "price": "7.8",
-      "change_pct": "4.56%",
+      "price": "7.73",
+      "change_pct": "-0.9%",
       "target_date": "20260119",
       "min_distance": 73.9688,
       "min_distance_name": "中信证券-20240708-20240730",
@@ -1386,8 +1386,8 @@
     {
       "code": "601698",
       "name": "中国卫通",
-      "price": "19.8",
-      "change_pct": "-3.41%",
+      "price": "20.7",
+      "change_pct": "4.55%",
       "target_date": "20260119",
       "min_distance": 74.0803,
       "min_distance_name": "微芯生物-20250527-20250620",
@@ -1446,8 +1446,8 @@
     {
       "code": "300965",
       "name": "恒宇信通",
-      "price": "31.4",
-      "change_pct": "-5.31%",
+      "price": "33.45",
+      "change_pct": "6.53%",
       "target_date": "20260119",
       "min_distance": 74.1882,
       "min_distance_name": "瑞达期货-20251020-20251107",
@@ -1506,13 +1506,19 @@
     {
       "code": "002651",
       "name": "利君股份",
-      "price": "7.26",
-      "change_pct": "-1.09%",
+      "price": "7.53",
+      "change_pct": "3.72%",
       "target_date": "20260119",
       "min_distance": 74.3033,
       "min_distance_name": "中信证券-20240708-20240730",
       "matching_period": "['20251224']-['20260119']",
       "news": [
+        {
+          "title": "成飞概念上涨5.61%，9股主力资金净流入超千万元",
+          "date": "12-08 04:43",
+          "source": "利君股份资讯",
+          "url": "https://guba.eastmoney.com/news,002651,1807255211.html"
+        },
         {
           "title": "本周十大牛熊股出炉：华为算力概念股高居涨幅榜首，狂飙120.78%",
           "date": "12-05 07:33",
@@ -1554,20 +1560,14 @@
           "date": "12-01 04:59",
           "source": "利君股份资讯",
           "url": "https://guba.eastmoney.com/news,002651,1804154664.html"
-        },
-        {
-          "title": "利君股份(002651)龙虎榜数据(12-01)",
-          "date": "12-01 04:26",
-          "source": "利君股份资讯",
-          "url": "https://guba.eastmoney.com/news,002651,1804138967.html"
         }
       ]
     },
     {
       "code": "601512",
       "name": "中新集团",
-      "price": "7.07",
-      "change_pct": "0.86%",
+      "price": "7.17",
+      "change_pct": "1.41%",
       "target_date": "20260119",
       "min_distance": 74.3312,
       "min_distance_name": "华纳药厂-20250409-20250512",
@@ -1626,8 +1626,8 @@
     {
       "code": "600682",
       "name": "南京新百",
-      "price": "4.63",
-      "change_pct": "0%",
+      "price": "4.78",
+      "change_pct": "3.24%",
       "target_date": "20260119",
       "min_distance": 74.3798,
       "min_distance_name": "瑞达期货-20251020-20251107",
@@ -1686,13 +1686,49 @@
     {
       "code": "600999",
       "name": "招商证券",
-      "price": "15.37",
-      "change_pct": "26%",
+      "price": "15.49",
+      "change_pct": "0.78%",
       "target_date": "20260119",
       "min_distance": 74.5648,
       "min_distance_name": "瑞达期货-20251020-20251107",
       "matching_period": "['20251226']-['20260119']",
       "news": [
+        {
+          "title": "创业板做市业务规则征求意见结束 A股“竞价+做市”交易版图加速成形",
+          "date": "12-08 08:33",
+          "source": "招商证券资讯",
+          "url": "https://guba.eastmoney.com/news,600999,1807297557.html"
+        },
+        {
+          "title": "未报名却上榜，20家券商集体“退货”：新财富榜单怎么了？",
+          "date": "12-08 06:43",
+          "source": "招商证券资讯",
+          "url": "https://guba.eastmoney.com/news,600999,1807281279.html"
+        },
+        {
+          "title": "券商评价放榜：3家拿下“三榜全A”，5家单项降级",
+          "date": "12-08 06:23",
+          "source": "招商证券资讯",
+          "url": "https://guba.eastmoney.com/news,600999,1807279646.html"
+        },
+        {
+          "title": "5600万创投落地漳州，招商证券扮演什么角色？",
+          "date": "12-08 05:20",
+          "source": "招商证券资讯",
+          "url": "https://guba.eastmoney.com/news,600999,1807261684.html"
+        },
+        {
+          "title": "理奇智能、招商证券等在漳州成立新创业投资合伙企业，出资额5600万",
+          "date": "12-08 11:57",
+          "source": "招商证券资讯",
+          "url": "https://guba.eastmoney.com/news,600999,1807067969.html"
+        },
+        {
+          "title": "广发证券：杠杆资金略有回升 关注板块修复机会",
+          "date": "12-08 11:50",
+          "source": "招商证券资讯",
+          "url": "https://guba.eastmoney.com/news,600999,1807067628.html"
+        },
         {
           "title": "守本位、提质量、优生态 上市公司专项治理交出有益答卷",
           "date": "12-08 06:22",
@@ -1704,50 +1740,14 @@
           "date": "12-07 05:26",
           "source": "招商证券资讯",
           "url": "https://guba.eastmoney.com/news,600999,1806718310.html"
-        },
-        {
-          "title": "被获奖？新财富最佳分析师名单出炉，多家券商：未报名，求撤名",
-          "date": "12-07 12:18",
-          "source": "招商证券资讯",
-          "url": "https://guba.eastmoney.com/news,600999,1806495707.html"
-        },
-        {
-          "title": "前11月两融新开145万户 前7个月连增、后4个月连降 券商再立“开门红”目标",
-          "date": "12-07 11:22",
-          "source": "招商证券资讯",
-          "url": "https://guba.eastmoney.com/news,600999,1806476467.html"
-        },
-        {
-          "title": "四家合计目标规模268亿元！从母基金到并购基金，券商股权投资出现新分野",
-          "date": "12-07 11:02",
-          "source": "招商证券资讯",
-          "url": "https://guba.eastmoney.com/news,600999,1806449063.html"
-        },
-        {
-          "title": "年内15家券商董事长变更 部分为总经理升任",
-          "date": "12-07 09:46",
-          "source": "招商证券资讯",
-          "url": "https://guba.eastmoney.com/news,600999,1806381575.html"
-        },
-        {
-          "title": "债市早参12月7日|今日5000亿元3个月逆回购到期；监管规范银行间债券市场参与者交易行为",
-          "date": "12-07 08:50",
-          "source": "招商证券资讯",
-          "url": "https://guba.eastmoney.com/news,600999,1806445043.html"
-        },
-        {
-          "title": "2026，为何券商高管变动这样密集？",
-          "date": "12-06 07:54",
-          "source": "招商证券资讯",
-          "url": "https://guba.eastmoney.com/news,600999,1806198276.html"
         }
       ]
     },
     {
       "code": "300198",
       "name": "*ST纳川",
-      "price": "1.6",
-      "change_pct": "-1.23%",
+      "price": "1.62",
+      "change_pct": "1.25%",
       "target_date": "20260119",
       "min_distance": 74.781,
       "min_distance_name": "瑞达期货-20251020-20251107",
