@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 17:33:44",
+  "generated_at": "2027-01-01 17:47:42",
   "csv_source": "20260119-ret.csv",
   "total_stocks": 30,
   "stocks": [
@@ -314,6 +314,12 @@
       "matching_period": "['20251226']-['20260119']",
       "news": [
         {
+          "title": "今日数据精选：国补退出，多款手机主动降价；儿童手表强制性国家标准发布",
+          "date": "01-01 04:31",
+          "source": "中国石化资讯",
+          "url": "https://guba.eastmoney.com/news,600028,1817559029.html"
+        },
+        {
           "title": "全球油气市场震荡 国内增储上产有“底气”",
           "date": "12-31 08:31",
           "source": "中国石化资讯",
@@ -354,12 +360,6 @@
           "date": "12-31 05:55",
           "source": "中国石化资讯",
           "url": "https://guba.eastmoney.com/news,600028,1817000466.html"
-        },
-        {
-          "title": "A股新指数明日发布 样本股包括中国石化、中国石油等40只",
-          "date": "12-30 07:57",
-          "source": "中国石化资讯",
-          "url": "https://guba.eastmoney.com/news,600028,1816941129.html"
         }
       ]
     },
@@ -674,6 +674,12 @@
       "matching_period": "['20251226']-['20260119']",
       "news": [
         {
+          "title": "人形机器人商业化进阶：文旅投放加码 工业应用闯关",
+          "date": "01-01 04:47",
+          "source": "领益智造资讯",
+          "url": "https://guba.eastmoney.com/news,002600,1817602115.html"
+        },
+        {
           "title": "IPO年终观察室｜跻身全球第二！港交所全年139股募资超4100亿港元，四季度发行放缓",
           "date": "12-30 06:39",
           "source": "领益智造资讯",
@@ -714,12 +720,6 @@
           "date": "12-29 06:22",
           "source": "领益智造资讯",
           "url": "https://guba.eastmoney.com/news,002600,1816301307.html"
-        },
-        {
-          "title": "领益智造2027年度预计担保总额度不超420亿元 累计担保余额占净资产69.59%",
-          "date": "12-29 05:17",
-          "source": "领益智造资讯",
-          "url": "https://guba.eastmoney.com/news,002600,1816305684.html"
         }
       ]
     },
